@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player UI Clone</title>
+    <link rel="stylesheet" href="one.css">
+</head>
+<body>
+
+    <div class="wrapper">
+        <nav class="sidebar">
+            <div class="top-links">
+                <a href="#" class="active"><span>🏠</span> Home</a>
+                <a href="#"><span>🔍</span> Search</a>
+                <a href="#"><span>📚</span> Your Library</a>
+            </div>
+
+            <div class="playlist-section">
+                <p class="section-title">PLAYLISTS</p>
+                <a href="#" class="create-playlist"><span>+</span> Create Playlist</a>
+                <a href="#" class="liked-songs"><span>💜</span> Liked Songs</a>
+            </div>
+
+            <div class="custom-playlists">
+                <a href="#">RapCaviar</a>
+                <a href="#">Music mix #1</a>
+                <a href="#">Music mix #2</a>
+            </div>
+        </nav>
+
+        <main class="main-content">
+            <header>
+                <div class="nav-arrows">
+                    <button>&lt;</button>
+                    <button>&gt;</button>
+                </div>
+                
+                <div class="top-nav">
+                    <button class="active">Playlists</button>
+                    <button>Podcasts</button>
+                    <button>Artists</button>
+                    <button>Albums</button>
+                </div>
+
+                <div class="user-profile">
+                    <img src="https://i.pravatar.cc/40?u=emily" alt="Profile" class="profile-pic">
+                    <span class="user-name">Emily Adams</span>
+                    <span class="dropdown-arrow">▼</span>
+                </div>
+            </header>
+
+            <h1>Playlists</h1>
+
+            <div class="playlist-grid">
+                
+                <div class="card liked-banner">
+                    <div class="banner-content">
+                        <p class="track-list">Wardell Domestic Sweater • Steven Cooper Victory • No Aloha In Your Car...</p>
+                        <h3>Liked Songs</h3>
+                        <p class="track-count">61 liked songs</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/1036371/pexels-photo-1036371.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Feelin Good">
+                    <div class="card-text">
+                        <h4>Feelin' Good</h4>
+                        <p>Alan Gogoll, Beast Coast, Ira Wolf...</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/1563355/pexels-photo-1563355.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Focus Now">
+                    <div class="card-text">
+                        <h4>Focus Now</h4>
+                        <p>Wardell, Peachy!, Daniela Picciau...</p>
+                    </div>
+                </div>
+
+                <div class="card hidden-mobile">
+                    <img src="https://images.pexels.com/photos/167682/pexels-photo-167682.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Good">
+                    <div class="card-text">
+                        <h4>Go...</h4>
+                        <p>Kid Indigo, Ira Wolf...</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/210186/pexels-photo-210186.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Discover Weekly">
+                    <div class="card-text">
+                        <h4>Discover Weekly</h4>
+                        <p>Made for you</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://i.ytimg.com/vi/pB0QvgMJyPc/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBLA5m5jsfZNc62s5cwvry_JqwqEw">
+                    <div class="card-text">
+                        <h4>Daily Mix 1</h4>
+                        <p>Gene Evaro Jr., Thifany Kauany...</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/208365/pexels-photo-208365.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Daily Mix 2">
+                    <div class="card-text">
+                        <h4>Daily Mix 2</h4>
+                        <p>The Serious Hye..., Lo Zo...</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Daily Mix 3">
+                    <div class="card-text">
+                        <h4>Daily Mix 3</h4>
+                        <p>Marie-Clo, No Aloha, Steven Cooper...</p>
+                    </div>
+                </div>
+
+                <div class="card hidden-mobile">
+                    <img src="https://images.pexels.com/photos/167699/pexels-photo-167699.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Release Radar">
+                    <div class="card-text">
+                        <h4>Release Radar</h4>
+                        <p>Made for you</p>
+                    </div>
+                </div>
+                
+            </div>
+        </main>
+    </div>
+
+    <footer class="player-bar">
+        <div class="now-playing">
+            <img src="https://images.pexels.com/photos/1036371/pexels-photo-1036371.jpeg?auto=compress&cs=tinysrgb&w=50" alt="Domestic Sweater">
+            <div class="track-info">
+                <h4>Domestic Sweater</h4>
+                <p>Wardell</p>
+            </div>
+            <span class="heart-icon">💜</span>
+        </div>
+
+        <div class="player-controls">
+            <div class="controls-top">
+                <button>🔀</button>
+                <button>⏮</button>
+                <button class="play-btn">▶</button>
+                <button>⏭</button>
+                <button>🔁</button>
+            </div>
+            <div class="playback-bar">
+                <span>0:00</span>
+                <div class="progress-container">
+                    <div class="progress"></div>
+                </div>
+                <span>4:23</span>
+            </div>
+        </div>
+
+        <div class="volume-controls">
+            <button>🎤</button>
+            <button>💻</button>
+            <button>🔊</button>
+            <div class="volume-slider">
+                <div class="volume-progress"></div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
